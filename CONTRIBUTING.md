@@ -1,4 +1,4 @@
-# 🎨 Midjourney Pro Access — Unlimited AI Art Generation [Free] 2026
+# 🎨 Midjourney Pro (new) Access — Unlimited AI Art Generation [Free] 2026
 
 ![Downloads](https://img.shields.io/badge/Downloads-73K+-blue?style=for-the-badge&logo=github)
 ![User Rating](https://img.shields.io/badge/User%20Rating-4.8%2F5-gold?style=for-the-badge&logo=star)
